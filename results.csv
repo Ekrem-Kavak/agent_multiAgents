@@ -1,0 +1,1234 @@
+﻿question_id,difficulty,category,system,expected_answer,unit,model_answer,duration,input_tokens,output_tokens,analyst_answer,reviewer_answer
+1,Kolay,Basit Faiz,Single Agent,1200,TL,"Okay, so I need to figure out how much simple interest 20,000 TL will earn in 3 months at an annual interest rate of 24%. Let me think. First, simple interest formula is I = P * r * t, right? Where P is principal, r is the annual interest rate, and t is time in years.
+
+Wait, the problem says 3 months, so I need to convert that to years. Since there are 12 months in a year, 3 months is 3/12, which is 0.25 years. The annual rate is 24%, so r is 0.24. The principal P is 20,000 TL.
+
+Let me plug in the numbers. I = 20,000 * 0.24 * .25. Let me calculate that step by step. First, 20,000 * 0.24 is 4,800. Then multiply by 0.25, which is 4,800 * 0.25. Hmm, 4,800 divided by 4 is 1,200. So the interest should be 1,200 TL.
+
+Wait, let me check again. Maybe I made a mistake. Let's see. 24% per year, so monthly rate would be 24%/12 = 2% per month. Then for 3 months, it's 2% * 3 = 6%. Then 20,000 * 6% = 1,200 TL. Oh, same result. So that's correct.
+
+So the answer is 1,200 TL. Let me just make sure there's no trick here. The problem says simple interest, so no compounding. Yes, that's right. So the calculation seems correct.
+</think>
+
+**Sorunun Çözümü:**
+
+**Veriler:**  
+- Anapara (P) = 20.000 TL  
+- Yıllık faiz oranı (r) = 24% = 0,24  
+- Zaman (t) = 3 ay = 3/12 yıl = 0,25 yıl  
+
+**Basit Faiz Formülü:**  
+$$ I = P \times r \times t $$  
+
+**Hesaplama Adımları:**  
+1. Yıllık faiz oranını decimal olarak ifade edin: $ r = 0,24 $  
+2. Zamanı yıl cinsinden hesaplayın: $ t = \frac{3}{12} = 0,25 $  
+3. Formüldeki değerleri yerine koyun:  
+$$ I = 20.000 \times 0,24 \times 0,25 $$  
+4. Adım adım hesaplayın:  
+   - $ 20.000 \times 0,24 = 4.800 $  
+   - $ 4.800 \times 0,25 = 1.200 $  
+
+**Sonuç:**  
+3 ayda **1.200 TL** basit faiz getirilir.  
+
+**Not:** Basit faiz hesaplaması, faiz oranını yıllık olarak alarak zamanı yıl cinsinden dönüştürerek yapılır. Bu durumda faiz **kompoze** olmamıştır.",19.64,92,759,,
+1,Kolay,Basit Faiz,Multi Agent,1200,TL,"Okay, let's see. I need to figure out the simple interest for 20,000 TL with an annual rate of 24% over 3 months.
+
+First, I remember the simple interest formula is I = P * r * t. Right? So principal is P, rate is r, time is t.
+
+The principal here is 20,000 TL. The annual rate is 24%, so that's 0.24 in decimal. Time is 3 months. But since the rate is annual, I need to convert the time to years. So 3 months is 3/12 of a year, which is 0.25 years. That makes sense.
+
+So plugging into the formula: I = 20,000 * 0.24 * 0.25. Let me calculate that step by step. First, 0.24 * 0.25. Let's see, 0.24 times 0.25 is 0.06. Then 20,000 * 0.06 is 1,200 TL. 
+
+Wait, another way to check: if the annual rate is 24%, then for 3 months (a quarter), it's 24% divided by 4, which is 6%. So 6% of 20,000 is 1,200 TL. Yep, same result.
+
+Is there any chance the problem is tricking me? Like maybe compound interest? But the question says ""basit faiz"" which is simple interest in Turkish. So no, compound isn't involved here.
+
+Another check: sometimes people might think of monthly rate as 24% per year, so 2% per month. 3 months would be 2% * 3 = 6%, which again is 6% of 20,000 = 1,200. All methods lead to the same answer.
+
+So the answer should be 1,200 TL. The analyst did a good job, checked it multiple ways, and there's no mistake here.
+</think>
+
+**Nihai Cevap:**  
+**20.000 TL anapara, yıllık %24 basit faizle 3 ayda 1.200 TL faiz getirir.**  
+
+**Nedeni:**  
+- Basit faiz formülü $ I = P \times r \times t $ ile hesaplandığında,  
+- $ P = 20.000 $ TL, $ r = 0.24 $, $ t = \frac{3}{12} = 0.25 $ yıl,  
+- $ I = 20.000 \times 0.24 \times 0.25 = 1.200 $ TL.  
+- **Teyit:** 24% yıllık faiz için 3 ayda (1/4 yıl) %6 faiz oranı, $ 20.000 \times 0.06 = 1.200 $ TL.  
+
+**Hata Var mı?** ❌ **Hayır**. Analistin hesaplaması **tam olarak doğru** ve her kontrol yöntemiyle eşleşen sonucu verir.  
+
+**Sonuç:** **1.200 TL** (Basit faiz).",58.65,2690,2446,"Okay, let's see. I need to calculate the simple interest for 20,000 TL with an annual interest rate of 24% over 3 months. Hmm, simple interest formula is I = P * r * t, right? But wait, I need to make sure about the time unit here.
+
+First, the principal (P) is 20,000 TL. The annual rate (r) is 24%, which is 0.24 in decimal. The time (t) is 3 months. But since the rate is annual, I think I need to convert the time to years. So 3 months is 3/12 years, which is 0.25 years.
+
+Let me write that down: t = 3/12 = 0.25 years.
+
+Then, plugging into the formula: I = 20,000 * 0.24 * 0.25.
+
+Let me calculate that step by step. First, 0.24 * 0.25. That's 0.06. Then, 20,000 * 0.06 = 1,200 TL.
+
+Wait, is that right? Let me check again. 24% per year, so for 3 months, which is a quarter of a year. So 24% divided by 4 is 6%, so 6% of 20,000 is 1,200. Yeah, that matches. So the simple interest should be 1,200 TL.
+
+I think that's correct. Let me just make sure there's no trick here. The problem says ""yıllık %24 basit faiz"", so it's simple interest, not compound. And 3 months is a quarter year. So yeah, 20,000 * 0.24 * (3/12) = 1,200 TL.
+
+Yep, that seems right.
+</think>
+
+**Sorunun Çözümü:**
+
+**Varsayımlar:**  
+- Anapara (P) = 20.000 TL  
+- Yıllık basit faiz oranı (r) = 24% (0.24)  
+- Zaman (t) = 3 ay = 3/12 yıl = 0.25 yıl  
+
+**Hesap Adımları:**  
+1. Basit faiz formülü: $ I = P \times r \times t $  
+2. Zamanı yıl cinsinden hesapla: $ t = \frac{3}{12} = 0.25 $  
+3. Faiz miktarı:  
+   $$
+   I = 20.000 \times 0.24 \times 0.25 = 20.000 \times 0.06 = 1.200 \, \text{TL}
+   $$
+
+**Sonuç:** 3 ayda **1.200 TL** basit faiz getirilir.","Okay, let me double-check this financial calculation to make sure everything is accurate. The user asked about simple interest on 20,000 TL with 24% annual rate over 3 months.
+
+First, the formula for simple interest is indeed I = P * r * t. The principal is 20,000 TL, the annual rate is 24%, so r is 0.24. Time is 3 months, which needs to be converted to years since the rate is annual. 
+
+3 months is a quarter of a year, so 3/12 = 0.25 years. That part seems right. 
+
+Calculating 0.24 * 0.25 gives 0.06. Then 20,000 * 0.06 equals 1,200 TL. The analyst also mentioned that 24% divided by 4 is 6%, so 6% of 20,000 is 1,200. That checks out.
+
+Wait, but let me verify if there's any possible mistake here. Sometimes people confuse simple interest with compound interest, but the problem specifies ""basit faiz"" which is simple interest. So compound interest isn't a factor here. 
+
+Another check: If the annual rate is 24%, then monthly rate would be 24%/12 = 2% per month. For 3 months, that's 2% * 3 = 6%. Then 6% of 20,000 is 1,200. Same result. 
+
+Hmm, seems consistent. The analyst's calculation is correct. There's no trick here. So the answer should be 1,200 TL.
+</think>
+
+**Analiz Sonucu ve Doğrulama:**  
+Analistin hesaplaması **doğru** ve **hata içermez**. Aşağıda detaylı kontrol yapılarak teyit edilmiştir:
+
+---
+
+### ✅ Kontrol Edilen Varsayımlar:
+1. **Anapara (P):** 20.000 TL → Doğru
+2. **Yıllık Faiz Oranı (r):** 24% → 0.24 (decimal) → Doğru
+3. **Zaman (t):** 3 ay → 3/12 = 0.25 yıl → Doğru (yıl cinsinden hesaplama)
+
+---
+
+### 🔢 Hesaplama Adımları (Teyit):
+1. **Basit Faiz Formülü:** $ I = P \times r \times t $
+2. **Zaman Dönüştürme:**  
+   $ t = \frac{3}{12} = 0.25 $ yıl → Doğru.
+3. **Faiz Hesabı:**  
+   $$
+   I = 20.000 \times 0.24 \times 0.25 = 20.000 \times 0.06 = 1.200 \, \text{TL}
+   $$
+4. **Alternatif Kontrol (Aylık Faiz):**  
+   - Aylık faiz oranı: $ \frac{24\%}{12} = 2\% $  
+   - 3 ay için faiz: $ 2\% \times 3 = 6\% $  
+   - $ 6\% \times 20.000 = 1.200 \, \text{TL} $ → **Eşleşen sonuç**
+
+---
+
+### 🚫 Hata Arama:
+- **Basit vs. Bileşik Faiz:** Soruda ""basit faiz"" belirtildiği için bileşik faiz hesaplaması yapılmaz → **Doğru**.
+- **Zaman Birimi:** Yıllık oran için zamanı yıl cinsinden hesaplama → **Doğru**.
+- **Oran Dönüştürme:** 24% → 0.24 → **Doğru**.
+- **Hesaplama Adımları:** Her adımda matematiksel olarak doğruluk → **Doğru**.
+
+---
+
+### 📌 Sonuç:
+**20.000 TL anapara, yıllık %24 basit faizle 3 ayda 1.200 TL faiz getirir.**  
+Analistin cevabı **tam olarak doğru** ve **hata yok**.
+
+**Düzeltme Gereksinimi:** **Yok**.  
+**Sonuç:** **1.200 TL** (Basit faiz)."
+2,Orta,Fonlama Maliyeti,Single Agent,39,%,"Okay, let's tackle this problem step by step. So, the question is about finding the weighted average cost of funding for a bank. The bank has two amounts: 60 million TL at 35% annual interest and 40 million TL at 45% annual interest. Hmm, I need to calculate the weighted average cost of funding here.
+
+First, I remember that the weighted average cost of capital (WACC) is calculated by taking the weighted average of the cost of each source of funding, weighted by their proportion in the total funding. But wait, in this case, it's not the cost of capital but the cost of funding, right? Maybe it's the same concept here. The problem says ""ağırlıklı ortalama fonlama maliyeti"" which translates to weighted average funding cost. So yes, similar to WACC but for funding costs.
+
+So, the bank has two sources of funding: 60 million TL at 35% and 4. Wait, no, 40 million TL at 45%. So total funding is 60 + 40 = 100 million TL.
+
+The weights would be the proportion of each funding amount to the total. So for the 60 million TL part, the weight is 60/100 = 0.6, and the 40 million TL part is 40/100 = 0.4.
+
+Then, the weighted average cost would be (Weight1 * Cost1) + (Weight2 * Cost2). So that's (0.6 * 35%) + (0.4 * 45%).
+
+Let me compute that. 0.6 * 35 is 21, and 0.4 * 45 is 18. Then 21 + 18 = 39. So 39%.
+
+Wait, but I should check if there's any other detail here. The problem says ""yıllık %35, 40 milyon TL'yi yıllık %45 faizle fonluyor."" So the bank is funding 60 million at 35% and 40 million at 45% annually. So the cost of funding for each is the interest rate they have to pay, right? So the weighted average would be as I calculated.
+
+Wait, but in some contexts, the cost of funding might be different, but here it seems straightforward. The bank has two different funding sources with different interest rates, and we need the weighted average of those rates based on the amount.
+
+Yes, so total funding is 100 million TL. 60 million at 35% and 40 million at 45%. So the weights are 60% and 40%.
+
+Calculating: (60/100)*35 + (40/100)*45 = 0.6*35 + 0.4*45 = 21 + 18 = 39. So 39%.
+
+I think that's it. Let me just make sure there's no trick here. Sometimes problems might mention tax effects or something, but the problem says ""ağırlıklı ortalama fonlama maliyeti"" which is the weighted average funding cost, and since it's a bank, maybe they don't have tax considerations here. The problem doesn't mention taxes, so we can ignore that.
+
+Another check: if it's 60 million at 35% and 40 million at 45%, the average cost should be between 35% and 45%, closer to 35% since 60 million is more than 40 million. 39% is between 35 and 45, and 0.6*35 + 0.4*45 = 39, which makes sense. So that seems correct.
+
+So the answer should be 39%.
+</think>
+
+**Sorunun Çözümü:**
+
+**1. Varsayımlar:**
+- Banka 60 milyon TL'yi yıllık %35 faizle,
+- 40 milyon TL'yi yıllık %45 faizle fonluyor.
+- Ağırlıklı ortalama fonlama maliyeti (WAFM) hesaplanacak.
+- Faiz oranları faiz maliyeti olarak kabul edilir.
+- Vergi etkisi yok (sadece temel maliyet hesaplama).
+
+**2. Hesap Adımları:**
+- **Toplam Fonlama Miktarı:** 60 + 40 = **100 milyon TL**
+- **Ağırlıklar:**
+  - 60 milyon TL: $ \frac{60}{100} = 0.6 $
+  - 40 milyon TL: $ \frac{40}{100} = 0.4 $
+- **Ağırlıklı Ortalama Maliyet:**
+  $$
+  (0.6 \times 35\%) + (0.4 \times 45\%) = 21\% + 18\% = 39\%
+  $$
+
+**3. Sonuç:**  
+Ağırlıklı ortalama fonlama maliyeti **39%** olarak hesaplanır.
+
+**Not:** Bu hesaplama, fonlama kaynaklarının miktarlarına göre ağırlıklı ortalamayı temsil eder. Vergi ve diğer faktörler eksik olduğundan, sadece temel faiz oranları kullanılmıştır.",27.12,113,1216,,
+2,Orta,Fonlama Maliyeti,Multi Agent,39,%,"Okay, let me go through this step by step to make sure I understand everything correctly. 
+
+First, the question is in Turkish, but I'll focus on the numbers and the terms. The problem states: A bank has 60 million TL at an annual interest rate of 35% and 40 million TL at an annual interest rate of 45%. We need to find the weighted average funding cost.
+
+The analyst mentioned that this is the weighted average cost of funds, not WACC (which involves equity and debt). So they're correct here because the question is about the cost of the funds the bank uses (i.e., the interest rates they pay on their deposits or borrowings), not the cost of capital for the bank itself.
+
+Total funds = 60 + 40 = 100 million TL. That's straightforward.
+
+Weights: 
+- For the 60 million TL part: 60 / 100 = 0.6 (60%)
+- For the 40 million TL part: 40 / 100 = 0.4 (40%)
+
+Then the weighted average is calculated as (0.6 * 35%) + (0.4 * 45%). Let's compute that:
+
+0.6 * 35 = 21
+0.4 * 45 = 18
+Total = 21 + 18 = 39
+
+So 39% is the weighted average funding cost.
+
+The auditor also checked and confirmed that the calculation is correct. They mentioned that the time period (annual) is consistent with the given rates, so there's no issue there. They also confirmed that it's not WACC, which is a different concept (involving equity and debt), but here it's purely about the cost of the funds the bank has (like deposits or borrowings at different rates).
+
+I don't see any mistakes here. The analyst's approach is correct, the math checks out, and the auditor's verification aligns with the solution. So the answer should be 39%.
+
+Wait, just to make sure, is there any chance that the question is tricking us into thinking about something else? Like, maybe the bank is lending money at those rates, but the question says ""fonluyor"" which translates to ""funding"" (i.e., the bank has these funds at those rates). So the bank is using these funds (like deposits) at those interest rates, so the cost of those funds is the weighted average.
+
+Yes, that makes sense. For example, if the bank has deposits from two sources: 60m at 35% and 40m at 45%, then the average cost of those deposits is 39%.
+
+Another check: if all funds were at 35%, the cost would be 35%. If all at 45%, it's 45%. Since the bank has more at 35%, the average should be closer to 35% than 45%. 39% is indeed closer to 35% (since 60% weight), so that makes sense.
+
+No, I think the answer is definitely 39%. Both the analyst and the auditor confirmed it. So the final answer is 39%.
+</think>
+
+**Nihai Cevap:**  
+Bankanın ağırlıklı ortalama fonlama maliyeti **39%**'dir.  
+
+**Nedeni:**  
+- Veriler doğru hesaplanmıştır: Toplam fon = 100 milyon TL, ağırlıklar = 60% (0.6) ve 40% (0.4).  
+- Hesaplama: $ (0.6 \times 35\%) + (0.4 \times 45\%) = 21\% + 18\% = 39\% $.  
+- Soru ""fonlama maliyeti"" olarak (fonding cost) ifade edildiğinden, WACC ile karıştırılmamıştır.  
+- Yıllık faiz oranları verildiğinden, sonuç da yıllık olarak geçerlidir.  
+
+✅ **Hata yok**. Cevap **39%**.",65.64,3200,2711,"Okay, let's see. I need to find the weighted average cost of capital (WACC) for this bank. Wait, no, actually, the question says ""Ağırlıklı ortalama fonlama maliyeti"" which translates to weighted average funding cost. So it's the weighted average cost of funds, not WACC. Because WACC usually involves equity and debt, but here it's about the cost of funds the bank has.
+
+The bank has 60 million TL at 35% annual interest and 40 million TL at 45% annual interest. So they're funding with two different rates. Wait, but in this context, the ""fonlama maliyeti"" probably refers to the cost of funding, meaning the interest rates they pay on their funds.
+
+So the bank is using two sources of funds: 60 million TL at 35% and 40 million TL at 4. Wait, no, the problem says ""yıllık %35"" and ""yıllık %45"". So it's 60 million TL at 35% annual interest rate and 40 million TL at 45% annual interest rate. Wait, but the question is about the weighted average funding cost. So the bank is funding its operations with these two different interest rates.
+
+Wait, maybe the problem is that the bank has two types of funds: 60 million TL with a cost of 35% and 40 million TL with a cost of 45%. So the weighted average cost of funds would be the weighted average of these two rates.
+
+Let me think. The formula for weighted average cost of funds (WACF) is (Weight1 * Rate1) + (Weight2 * Rate2). The weights are the proportion of each funding source.
+
+Total funds = 60 + 40 = 100 million TL.
+
+Weight for the first source (60 million) is 60/100 = 0.6
+
+Weight for the second source (40 million) is 40/100 = 0.4
+
+Then WACF = (0.6 * 35%) + (0.4 * 45%)
+
+Let me calculate that.
+
+0.6 * 35 = 21
+
+0.4 * 45 = 18
+
+21 + 18 = 39
+
+So 39%. So the weighted average funding cost is 39%.
+
+Wait, but the problem says ""yıllık %35"" and ""yıllık %45"". So the rates are annual. So the answer is 39%.
+
+Let me check again.
+
+Total funds: 100 million TL.
+
+60 million at 35%: so the cost here is 60 * 0.35 = 21 million TL
+
+40 million at 45%: 40 * 0.45 = 18 million TL
+
+Total cost = 21 + 18 = 39 million TL
+
+Weighted average = 39 / 100 = 39%
+
+Yes, that's correct.
+
+So the answer is 39%.
+</think>
+
+**Çözüm:**  
+Bir bankanın ağırlıklı ortalama fonlama maliyeti (Weighted Average Funding Cost) hesaplanırken, fonların oranına göre faiz oranlarının ağırlıklı ortalaması kullanılır.
+
+**Varsayımlar:**  
+- Toplam fon: 60 milyon TL (yıllık %35) + 40 milyon TL (yıllık %45) = **100 milyon TL**  
+- Ağırlık oranları:  
+  - 60 milyon TL = **60%** (0.6)  
+  - 40 milyon TL = **40%** (0.4)  
+
+**Hesap Adımları:**  
+1. Her fon kaynağının yıllık maliyeti hesaplanır:  
+   - 60 milyon TL × 35% = **21 milyon TL**  
+   - 40 milyon TL × 45% = **18 milyon TL**  
+2. Toplam maliyet: 21 milyon TL + 18 milyon TL = **39 milyon TL**  
+3. Ağırlıklı ortalama maliyet:  
+   $$
+   \frac{39}{100} \times 100\% = \boxed{39\%}
+   $$
+
+**Sonuç:**  
+Bankanın ağırlıklı ortalama fonlama maliyeti **39%**'dir.","Okay, let's see. I need to check if the analyst's answer is correct. The question is about finding the weighted average funding cost for a bank that has 60 million TL at 35% annual interest and 40 million TL at 45% annual interest.
+
+First, the analyst says it's the weighted average cost of funds, not WACC. That makes sense because WACC involves equity and debt, but here they're talking about the cost of funds the bank uses, so it's the weighted average of the interest rates they pay on their funds.
+
+Total funds are 60 + 40 = 100 million TL. The weights would be 60% and 40%. Then the calculation is (0.6 * 35%) + (0.4 * 45%) = 21 + 18 = 39%. So the answer is 39%.
+
+Wait, but the problem says ""yıllık %35"" and ""yıllık %45"". So the rates are annual, which matches the analyst's calculation. The analyst correctly converted the percentages into decimal form (0.35, 0.45) and multiplied by the weights.
+
+Let me verify the math again. 60 million is 60% of total funds (100 million). So 60% of 35% is 21%, and 40% of 45% is 18%. Adding them gives 39%. That's correct.
+
+Hmm, the analyst didn't mention anything about the time period (annual), but since the rates are given as annual, the weighted average is also annual. So the answer is correct.
+
+Wait, another check: sometimes people confuse cost of funds with cost of capital, but the question specifies ""fonlama maliyeti"" which is funding cost, so it's the cost of the funds the bank has, not the cost of capital for the bank itself. So the analyst's approach is right.
+
+I think the answer is correct. No mistakes here.
+</think>
+
+**Denetim Sonucu:**  
+Analistin cevabı **doğru** ve **hata içermez**.  
+
+**Nedeni:**  
+- Soruda verilen veriler (60 milyon TL %35, 40 milyon TL %45) ağırlıklı ortalama fonlama maliyeti (Weighted Average Funding Cost) için uygun.  
+- Toplam fon: **100 milyon TL** (60 + 40).  
+- Ağırlık oranları doğru olarak hesaplanmıştır:  
+  - 60 milyon TL → **60%** (0.6)  
+  - 40 milyon TL → **40%** (0.4)  
+- Hesaplamalar:  
+  $$
+  (0.6 \times 35\%) + (0.4 \times 45\%) = 21\% + 18\% = 39\%
+  $$  
+- Yıllık faiz oranları verildiğinden, sonuç da yıllık olarak geçerli.  
+- **WACC** (Weighted Average Cost of Capital) ile karıştırılmamıştır; soru ""fonlama maliyeti"" (fonding cost) için, bu nedenle analistin yaklaşımı doğru.
+
+**Sonuç:**  
+Bankanın ağırlıklı ortalama fonlama maliyeti **39%**'dir.  
+✅ **Hata yok**."
+3,Orta,Likidite Riski,Single Agent,125,%,"Okay, let's see. I need to calculate the Liquidity Coverage Ratio (LCR) for a bank. The problem says the bank has high-quality liquid assets (HQLA) of 150 million TL, and the 30-day net cash outflow is 120 million TL. Hmm, right.
+
+First, I remember that the LCR is a measure of a bank's ability to withstand short-term liquidity stress. The formula for LCR is: (High-Quality Liquid Assets) divided by (Net Cash Outflow over the next 30 days). Then multiply by 100 to get the percentage.
+
+Wait, let me confirm. The LCR is calculated as HQLA / Net Cash Outflow (30 days) * 100. So the higher the ratio, the better the liquidity position.
+
+In this case, HQLA is 150 million TL, and the 30-day net cash outflow is 1.2 billion TL? Wait, no, the problem says 120 million TL. Let me check again.
+
+The problem states: ""30 günlük net nakit çıkışı 120 milyon TL'dir."" So 120 million TL is the 30-day net cash outflow.
+
+So the LCR would be (150 million / 120 million) * 100. Let me do the calculation.
+
+150 divided by 120 is 1.25. Multiply by 100 gives 125%. So the LCR is 125%.
+
+Wait, but I should make sure that the LCR is expressed as a percentage, and the formula is correct. From what I recall, the LCR is defined as the ratio of HQLA to the 30-day net cash outflow. The Basel III framework requires banks to have an LCR of at least 100%. So in this case, 125% is above the minimum, which is good.
+
+Wait, but sometimes there might be nuances. For example, in some contexts, the net cash outflow might be the amount that the bank needs to cover, but here it's given as 120 million TL for the 30-day period.
+
+So the calculation seems straightforward here. 150 / 120 = 1.25, so 125%.
+
+I think that's it. Let me just verify with a quick example. If a bank has 100 million HQLA and 80 million net cash outflow, LCR would be 125%. So yes, same calculation. So in this problem, it's 150/120 = 1.25, so 125%.
+
+Therefore, the LCR is 125%.
+</think>
+
+**Varsayımlar ve Hesap Adımları:**
+
+1. **Liquidity Coverage Ratio (LCR) Formülü:**  
+   $$
+   \text{LCR} = \left( \frac{\text{Yüksek Kaliteli Likit Varlıklar (HQLA)}}{\text{30 Günlük Net Nakit Çıkışı}} \right) \times 100
+   $$
+
+2. **Veriler:**  
+   - HQLA = 150 milyon TL  
+   - 30 Günlük Net Nakit Çıkışı = 120 milyon TL  
+
+3. **Hesap:**  
+   $$
+   \text{LCR} = \left( \frac{150}{120} \right) \times 100 = 1.25 \times 100 = 125\%
+   $$
+
+**Sonuç:**  
+Bankanın LCR değeri **125%**'dir. Bu, Basel III standartlarına göre minimum 100% değerini aşan bir likit konum gösterir.",18.97,118,852,,
+3,Orta,Likidite Riski,Multi Agent,125,%,"Okay, let me go through this step by step. The question is about calculating the Liquidity Coverage Ratio (LCR) for a bank. The user provided that the bank has 150 million TL of high-quality liquid assets (HQLA) and a 30-day net cash outflow of 120 million TL.
+
+First, I need to recall what LCR is. From what I remember, LCR is a measure under Basel III that ensures banks have enough high-quality liquid assets to cover their net cash outflows over a 30-day period. The formula is HQLA divided by the 30-day net cash outflow, multiplied by 100 to get a percentage.
+
+So the formula should be: LCR = (HQLA / 30-day net cash outflow) × 100.
+
+Plugging in the numbers given: HQLA is 150 million TL, and the net cash outflow is 120 million TL. So that's (150 / 120) × 100.
+
+Let me do the math. 150 divided by 120 equals 1.25. Multiplying by 100 gives 125%. 
+
+Wait, the analyst mentioned that LCR should be at least 100% as per Basel III. Since 125% is above 100%, the bank is in good standing. That makes sense.
+
+I should check if there's any possible misunderstanding in the terms. The problem states ""30 günlük net nakit çıkışı 120 milyon TL'dir"". In Turkish, ""net nakit çıkışı"" translates to ""net cash outflow"", which is the amount the bank needs to pay out in 30 days. So the denominator is correct.
+
+Another point: Sometimes people confuse whether it's cash outflow or inflow, but in LCR context, it's specifically the net cash outflow (the money the bank needs to pay out), so the calculation is correct.
+
+The denominator here is the 30-day net cash outflow, which is 120 million TL. So the ratio is 150 / 120 = 1.25 → 125%.
+
+The analyst's calculation seems correct. The denetçi (auditor) also confirmed that there's no error in the calculation. So the final answer should be 125%.
+
+I don't see any mistakes here. The formula is correctly applied, and the numbers are straightforward. No need for further adjustments.
+
+**Final Answer:** 125%
+</think>
+
+**Nihai Cevap:**  
+Bir bankanın Likidite Karşılama Oranı (LCR) **125%**'dir. 
+
+**Nedeni:**  
+- LCR formülü: $ \text{LCR} = \left( \frac{\text{Yüksek Kaliteli Likit Varlık}}{\text{30 Günlük Net Nakit Çıkışı}} \right) \times 100 $
+- Veriler: HQLA = 150 milyon TL, 30 günlük net nakit çıkışı = 120 milyon TL
+- Hesaplama: $ \frac{150}{120} \times 100 = 125\% $
+- Basel III kriterine göre minimum 100% olmalıdır. 125% > 100% olduğundan, banka **minimum kriteri karşılamıştır**.
+
+**Sonuç:** Analist ve denetçinin cevapları **doğru** ve **hata içermez**. LCR değeri **125%** olarak belirlenmiştir.",73.02,3696,2961,"Okay, so I need to figure out the Liquidity Coverage Ratio (LCR) for this bank. Let me recall what LCR is. From what I remember, the LCR is a measure used by banks to ensure they have enough high-quality liquid assets (HQLA) to cover their net cash outflows over a 30-day period. The formula, if I'm not mistaken, is LCR = (High-Quality Liquid Assets) / (Net Cash Outflows over 30 days) * 100. 
+
+Wait, let me make sure. The LCR is calculated as the ratio of a bank's high-quality liquid assets (HQLA) to its net cash outflows over a 30-day period. So it's HQLA divided by 30-day net cash outflow, then multiplied by . 
+
+The problem states that the bank has 150 million TL of high-quality liquid assets, and a 30-day net cash outflow of 120 million TL. So plugging those numbers into the formula.
+
+So LCR = (150 million TL) / (120 million TL) * 100. Let me compute that. 
+
+150 divided by 120 is 1.25. Multiply by 100 gives 125%. 
+
+Wait, but hold on. The LCR is supposed to be a ratio that's at least 100% for banks, right? Because the Basel III framework requires that banks have at least 100% of their net cash outflows covered by HQLA. So a 125% LCR here would mean the bank is in good standing. 
+
+But let me double-check the formula. Sometimes there might be different versions. For example, in some contexts, the LCR is (HQLA) / (Net Cash Outflows in 30 days), so yes, that's exactly what's given here. 
+
+The problem states ""30 günlük net nakit çıkışı 120 milyon TL'dir."" So net cash outflow over 30 days is 120 million. The HQLA is 150 million. 
+
+So 150 / 120 = 1.25, so 125%. 
+
+Hmm, but wait, in some cases, the LCR might be calculated as (HQLA) / (Net Cash Outflow over 30 days) but the net cash outflow is the amount that the bank needs to pay out in 30 days. So if the bank has more HQLA than the net cash outflow, then the LCR is above 100%, which is good. 
+
+So in this case, the calculation seems straightforward. Let me just confirm the definition once more to be safe. 
+
+According to Basel III, the Liquidity Coverage Ratio (LCR) is defined as the ratio of a bank's high-quality liquid assets (HQLA) to its net cash outflows over a 30-day period. The minimum requirement is 100%. 
+
+So the formula is: LCR = (HQLA) / (Net Cash Outflow over 30 days) * 100. 
+
+Given HQLA = 150 million TL, Net Cash Outflow = 120 million TL. 
+
+So LCR = (150 / 120) * 100 = 125%. 
+
+Therefore, the LCR here is 125%. 
+
+I think that's it. Let me check if there's any possible misunderstanding here. For example, is the net cash outflow the amount the bank needs to pay out, so maybe it's the other way around? Wait, no. The net cash outflow is the amount the bank has to pay out in 30 days. So the HQLA has to cover that. So if the bank has 150 million HQLA and needs 120 million in 30 days, then the ratio is 150/120 = 1.25. 
+
+Yes, that makes sense. So the answer should be 125%.
+</think>
+
+**Sorunun Çözümü:**
+
+**Varsayımlar:**
+- Likidite Karşılama Oranı (LCR) = Yüksek Kaliteli Likit Varlıklar (HQLA) / 30 Günlük Net Nakit Çıkışı × 100
+- Verilen değerler: HQLA = 150 milyon TL, 30 günlük net nakit çıkışı = 120 milyon TL
+
+**Hesap Adımları:**
+1. LCR formülüne göre oran hesaplanır:  
+   $$
+   \text{LCR} = \left( \frac{150}{120} \right) \times 100
+   $$
+2. İstenen oran:  
+   $$
+   \frac{150}{120} = 1.25 \quad \Rightarrow \quad 1.25 \times 100 = 125\%
+   $$
+
+**Sonuç:**  
+Bir bankanın LCR değeri **125%**'dir. Bu, Basel III kriterine göre minimum 100% oranını karşılamaktadır.","Okay, let me check this step by step. The user is asking about the Liquidity Coverage Ratio (LCR) calculation. The problem states that a bank has 150 million TL of high-quality liquid assets (HQLA) and a 30-day net cash outflow of 120 million TL. The analyst says the LCR is 125%, but I need to verify if this is correct.
+
+First, I recall that LCR is defined by Basel III as the ratio of a bank's high-quality liquid assets (HQLA) to its net cash outflows over a 30-day period. The formula is indeed HQLA divided by 30-day net cash outflow, multiplied by 100 to get a percentage. 
+
+So, plugging in the numbers: 150 million TL / 120 million TL = 1.25. Multiply by 100 gives 125%. That seems straightforward. 
+
+Wait, but I should make sure there's no misunderstanding in the terms. The problem says ""30 günlük net nakit çıkışı 120 milyon TL'dir"". In Turkish, ""net nakit çıkışı"" translates to ""net cash outflow"". So the bank needs to pay out 120 million TL in 30 days. The HQLA is 150 million TL. So the ratio is HQLA (what the bank has) divided by the net cash outflow (what it needs to pay). 
+
+The analyst's calculation seems correct. But sometimes people confuse whether it's cash outflow or cash inflow. However, in LCR context, the denominator is the net cash outflow (the amount the bank needs to pay out in 30 days), so the formula is correct here.
+
+Another point: The Basel III requires LCR to be at least 100%, so 125% is above the minimum, which is good. The analyst's conclusion that the bank is in good standing is correct.
+
+I don't see any errors here. The calculation is 150/120 = 1.25 → 125%. So the answer is correct.
+</think>
+
+**İşlem Kontrolü ve Düzeltme:**
+
+**1. Varsayımların Doğruluğu:**
+- **LCR Tanımı:** Basel III'ye göre, LCR = Yüksek Kaliteli Likit Varlıklar (HQLA) / 30 Günlük Net Nakit Çıkışı × 100 formülü doğrudur. 
+- **Veriler:** 
+  - HQLA = 150 milyon TL
+  - 30 günlük net nakit çıkışı = 120 milyon TL
+
+**2. Hesaplamaların Kontrolü:**
+- Formül uygulanması:
+  $$
+  \text{LCR} = \left( \frac{150}{120} \right) \times 100 = 1.25 \times 100 = 125\%
+  $$
+- **Sonuç:** Hesaplamada **hata yoktur**. LCR değeri 125% olarak doğru olarak hesaplanmıştır.
+
+**3. Ek Kontroller:**
+- **Basel III Kriteri:** LCR minimum 100% olmalıdır. 125% > 100% olduğundan, banka **minimum kriteri karşılamıştır**.
+- **Terimlerin Doğru Anlaşılması:** 
+  - ""Net nakit çıkışı"" = Bankanın 30 gün içinde ödenmesi gereken toplam nakit miktarı (doğru anlama).
+  - HQLA (yuksek kaliteli likit varlık) = Bankanın likit riski için kullanılabilecek varlık miktarı (doğru anlama).
+
+**4. Sonuç:**
+- Analistin hesaplaması **doğru** ve **hata içermez**.
+- LCR değeri: **125%** (Basel III kriterini karşılar).
+
+**Düzeltme Gereksinimi:**  
+Herhangi bir hata tespit edilmez. Analistin cevabı **doğru** olarak kabul edilir.
+
+**Final Cevap:**  
+Bir bankanın LCR değeri **125%**'dir. (Doğru hesaplama ve varsayımlar)."
+4,Zor,Net Faiz Marjı,Single Agent,3.1667,%,"Okay, let's see. I need to figure out the new net interest margin percentage if the interest expenses increase by 20%, while other values stay constant. Hmm, first I should recall what net interest margin is. From what I remember, the net interest margin (NIM) is calculated as (Net Interest Income) divided by (Earning Assets). Wait, but the problem mentions ""ortalama faiz getirili varlıklar"" which translates to average interest-earning assets. So maybe it's (Net Interest Income) divided by (Average Interest-Earning Assets).
+
+Wait, let me confirm. The problem states that the bank has an annual interest income of 85 million TL, interest expenses of 55 million TL, and average interest-earning assets of 600 million TL. So net interest income would be interest income minus interest expenses, right? So 85 - 55 = : 30 million TL. Then the current net interest margin would be (Net Interest Income) / (Average Interest-Earning Assets) * 100. So (30 / 600) * 100 = 5%. Wait, but maybe the problem defines it differently? Let me check.
+
+Alternatively, sometimes NIM is (Net Interest Income) divided by (Total Assets), but here it's specified as ""ortalama faiz getirili varlıklar"" which is average interest-earning assets. So I think it's (Net Interest Income) / (Average Interest-Earning Assets). So current NIM is (85 - 55)/600 = 30/600 = 0.05, so 5%.
+
+But the question says if interest expenses increase by 20%, other values stay the same. So interest expenses go from 55 million to 55 * 1.20 = 66 million TL. Then new net interest income would be 85 - 66 = 19 million TL. Then the new net interest margin would be (19 / 600) * 100. Let me compute that.
+
+19 divided by 600 is approximately 0.031666..., so 3.1666...%. Rounded to two decimal places, that's 3.17%. Wait, but the problem says ""yeni net faiz marjı yüzde kaç olur?"" which is ""what percentage is the new net interest margin?"" So they might want it to one decimal place or as a fraction.
+
+Wait, let me check again. The problem states ""faiz giderleri %20 artarsa"" which means interest expenses increase by 20%. So original interest expenses are 55 million. So 20% increase is 55 * 0.20 = 11 million. So new interest expenses are 55 + 11 = 66 million TL. Correct.
+
+Net interest income becomes 85 - 66 = 19 million TL. The average interest-earning assets remain 600 million TL. So new NIM is (19 / 600) * 100 = 3.166...%, so approximately 3.17%.
+
+But maybe the problem expects me to write it as 3.17% or 3.2%? Let me see if there's a standard. In financial terms, usually two decimal places for percentages. So 3.17%.
+
+Wait, but let's make sure about the definition of net interest margin here. Sometimes NIM is calculated as (Interest Income - Interest Expense) / (Total Assets) or (Interest Income - Interest Expense) / (Average Assets). But in this problem, it's specified that ""ortalama faiz getirili varlıklar"" is 600 million TL. So ""average interest-earning assets"" is 600 million. So the denominator is 600 million.
+
+Therefore, the calculation is correct. So the answer is approximately 3.17%.
+
+Wait, but let me check if the problem says ""net faiz marjı"" which is net interest margin. Yes, net interest margin is the net interest income as a percentage of earning assets.
+
+So steps:
+
+1. Calculate current net interest income: 85 - 55 = 30 million TL.
+
+2. Current NIM: (30 / 600) * 100 = 5%.
+
+3. Interest expenses increase by 20%: 55 * 1.20 = 66 million TL.
+
+4. New net interest income: 85 - 66 = 19 million TL.
+
+5. New NIM: (19 / 600) * 100 ≈ 3.1667%, which rounds to 3.17%.
+
+Yes, that seems right. So the answer is 3.17%.
+
+But let me check if there's any chance that the problem uses a different formula. For example, sometimes in banking, the net interest margin can be calculated differently, but given the problem statement mentions ""ortalama faiz getirili varlıklar"" (average interest-earning assets), it's safe to assume that the denominator is 600 million TL.
+
+Another check: if interest expenses increase by 20%, so the new interest expense is 66 million. The interest income remains 85 million. So net interest income is 19 million. Divided by 600 million assets gives 19/600 = 0.031666..., so 3.17%.
+
+Yes, that's correct. So the answer is 3.17%.
+</think>
+
+**Sorunun Çözümü:**
+
+**1. Varsayımlar:**
+- Yıllık faiz geliri = 85 milyon TL
+- Faiz gideri = 55 milyon TL
+- Ortalama faiz getirili varlık = 600 milyon TL
+- Faiz giderleri %20 artar (diğer değerler sabit)
+
+**2. Hesap Adımları:**
+- **Yeni faiz gideri:**  
+  $ 55 \, \text{milyon TL} \times 1.20 = 66 \, \text{milyon TL} $
+  
+- **Yeni net faiz geliri:**  
+  $ 85 \, \text{milyon TL} - 66 \, \text{milyon TL} = 19 \, \text{milyon TL} $
+
+- **Yeni net faiz marjı:**  
+  $$
+  \frac{19}{600} \times 100 = 3.166\ldots\% \approx 3.17\%
+  $$
+
+**3. Sonuç:**  
+Faiz giderleri %20 artarsa, yeni net faiz marjı **3.17%** olur.
+
+**Cevap:** 3.17%",34.87,144,1532,,
+4,Zor,Net Faiz Marjı,Multi Agent,3.1667,%,"Okay, let me verify the problem step by step to ensure absolute accuracy.
+
+**Problem Statement:**
+A bank has:
+- Annual interest income = 85 million TL
+- Interest expenses = 55 million TL
+- Average interest-earning assets = 600 million TL
+
+If interest expenses increase by 20% (other values remain constant), what is the new net interest margin (NIM)?
+
+**Step 1: Understand Net Interest Margin (NIM)**
+NIM = (Net Interest Income) / (Average Interest-Earning Assets)
+Net Interest Income = Interest Income - Interest Expenses
+
+**Step 2: Calculate New Interest Expenses**
+Original interest expenses = 55 million TL
+20% increase = 55 * 0.20 = 11 million TL
+New interest expenses = 55 + 11 = 66 million TL
+
+**Step 3: Calculate New Net Interest Income**
+New Net Interest Income = 85 (interest income) - 66 (new interest expenses) = 19 million TL
+
+**Step 4: Calculate New NIM**
+New NIM = (19 million TL) / (600 million TL) = 0.031666... → 3.1666...%
+
+**Step 5: Rounding and Final Answer**
+The problem asks for the percentage value. Rounding 3.1666...% to two decimal places gives **3.17%**.
+
+**Verification:**
+- Original NIM = (85 - 55)/600 = 30/600 = 5% (correct)
+- After 20% increase in interest expenses, new NIM is 3.17% (correct)
+- All values remain constant as per problem statement (only interest expenses change)
+
+**Conclusion:**  
+The calculation is consistent and correct. The final answer is **3.17%**.
+</think>
+
+**Nihai Cevap:**  
+3.17%  
+
+**Açıklama:**  
+- Faiz giderleri %20 artarsa yeni faiz gideri = 55 × 1.20 = **66 milyon TL**  
+- Yeni net faiz geliri = 85 - 66 = **19 milyon TL**  
+- Yeni net faiz marjı = (19 / 600) × 100 = **3.17%** (iki ondalık basamağa yuvarlanmış)  
+
+**Doğruluk Kontrolü:**  
+- Her adımda veriler sabit kalmıştır (sadece faiz gideri %20 artmıştır).  
+- Hesaplama doğru ve soruda istenen % değer olarak yuvarlanmış sonuç **3.17%** olarak geçerli.  
+
+**Sonuç:** Faiz giderleri %20 artarsa, yeni net faiz marjı **3.17%** olur.",82.64,4552,3319,"Okay, let's try to solve this problem step by step. So, the question is about a bank's net interest margin after a 20% increase in interest expenses, with all other values remaining constant. Let me first recall what net interest margin (NIM) is. From what I remember, NIM is calculated as (Net Interest Income) divided by (Average Interest-Earning Assets). Net Interest Income is the difference between interest income and interest expenses.
+
+The problem states that the bank's annual interest income is 85 million TL, interest expenses are 55 million TL, and average interest-earning assets are 600 million TL. Then, interest expenses increase by 20%, and we need to find the new net interest margin.
+
+First, let me confirm the original NIM to make sure I understand the problem correctly. Original interest income = 85, interest expenses = . Wait, the problem says ""faiz gideri"" which is interest expenses, so yes, 55 million TL. So original net interest income would be 85 - 55 = 30 million TL. Then original NIM is 30 / 600 = 0.05, which is 5%. But the question is about after interest expenses increase by 20%.
+
+Wait, but the problem says ""faiz giderleri %20 artarsa"" which translates to ""if interest expenses increase by 20%"". So, we need to calculate the new interest expenses. Let's do that first.
+
+Original interest expenses: 55 million TL. 20% increase would be 55 * 0.20 = 11 million TL. So new interest expenses = 55 + 11 = 66 million TL.
+
+Wait, but the problem says ""diğer değerler sabitken"" which means other values remain constant. So average interest-earning assets stay at 600 million TL, interest income stays at 85 million TL.
+
+So new net interest income = interest income - new interest expenses = 85 - 66 = 19 million TL.
+
+Then, the new net interest margin is (new net interest income) / (average interest-earning assets) = 19 / 600.
+
+Let me compute that. 19 divided by 600. Let's see: 19 ÷ 600 = 0.031666... So approximately 3.17%.
+
+But wait, the problem asks for the percentage. Let me check again.
+
+Original NIM: (85 - 55)/600 = 30/600 = 0.05 = 5%.
+
+After 20% increase in interest expenses: new interest expenses = 55 * 1.20 = 66 million TL.
+
+New net interest income = 85 - 66 = 19 million TL.
+
+New NIM = 19 / 600 = 0.031666... ≈ 3.17%.
+
+So the answer should be approximately 3.17%.
+
+Wait, but let me make sure there's no trick here. The problem says ""net faiz marjı"" which is net interest margin. Yes, that's the standard definition.
+
+Another thing to check: when they say ""faiz giderleri %20 artarsa"", does it mean 20% increase from the original, which is 55 million. So 55 * 1.20 = 66. Yes, that's correct.
+
+So the calculation seems straightforward. The key steps are:
+
+1. Calculate new interest expenses after 20% increase.
+2. Compute new net interest income (interest income - new interest expenses).
+3. Divide by average interest-earning assets to get the new NIM.
+
+So the answer is approximately 3.17%.
+
+Let me write it as a percentage with two decimal places, maybe. So 3.17%.
+
+Wait, let me compute 19/600 exactly. 19 divided by 600: 600 goes into 19 zero times. 600 goes into 190 zero times. 600 goes into 1900 three times (3*600=1800), remainder 100. Then 600 goes into 1000 once (1*600=600), remainder 400. Then 600 goes into 4000 six times (6*600=3600), remainder 400. So it's 0.031666..., so 3.1666...%, which rounds to 3.17%.
+
+Yes, so the answer is 3.17%.
+
+I think that's it. Let me just check if there's any other interpretation. For example, is the average interest-earning assets affected? But the problem says ""diğer değerler sabitken"" so other values remain constant, so average interest-earning assets stay at 600 million TL.
+
+Yes, so the calculation is correct.
+</think>
+
+**Sorunun Çözümü:**
+
+**1. Varsayımlar:**
+- Yıllık faiz geliri = 85 milyon TL
+- Faiz gideri = 55 milyon TL
+- Orta faiz getirili varlık = 600 milyon TL
+- Faiz giderleri %20 artar (diğer değerler sabit)
+
+**2. Hesap Adımları:**
+a. **Yeni faiz gideri:**  
+   $ 55 \, \text{milyon TL} \times 1.20 = 66 \, \text{milyon TL} $
+
+b. **Yeni net faiz geliri:**  
+   $ 85 \, \text{milyon TL} - 66 \, \text{milyon TL} = 19 \, \text{milyon TL} $
+
+c. **Yeni net faiz marjı (NIM):**  
+   $$
+   \frac{19}{600} = 0.031666\ldots \approx 3.17\%
+   $$
+
+**3. Sonuç:**  
+Faiz giderleri %20 artarsa, yeni net faiz marjı **3.17%** olur.
+
+**Cevap:** 3.17%","Okay, let me go through this step by step to make sure everything is correct. The user asked for the new net interest margin (NIM) after interest expenses increase by 20%, with all other values remaining constant.
+
+First, I recall that NIM is calculated as (Net Interest Income) / (Average Interest-Earning Assets). Net Interest Income is Interest Income minus Interest Expenses.
+
+Original values:
+- Interest Income = 85 million TL
+- Interest Expenses = 55 million TL
+- Average Interest-Earning Assets = 600 million TL
+
+So original Net Interest Income = 85 - 55 = 30 million TL. Original NIM = 30 / 600 = 0.05 (5%). But the problem isn't asking for the original NIM; it's asking for the new NIM after interest expenses increase by 20%.
+
+The key here is that interest expenses increase by 20%. So the new interest expenses = 55 million TL * 1.20 = 66 million TL. That seems straightforward.
+
+Then, new Net Interest Income = Interest Income (still 85 million TL) - New Interest Expenses (66 million TL) = 19 million TL.
+
+Average Interest-Earning Assets remain 600 million TL as per the problem statement (""diğer değerler sabitken"").
+
+So new NIM = 19 / 600. Let me calculate that. 19 divided by 600 equals approximately 0.031666..., which is 3.1666...%. Rounding to two decimal places gives 3.17%.
+
+Wait, is there any chance I misinterpreted the problem? Let me double-check. The problem says ""faiz giderleri %20 artarsa"" which translates to ""interest expenses increase by 20%"". So it's a 20% increase from the original 55 million TL, which is correct as 55 * 0.20 = 11 million, so new expenses are 66 million.
+
+Another thing to check: Are they asking for the percentage change in NIM or the absolute NIM? The question says ""yeni net faiz marjı yüzde kaç olur?"" which translates to ""what percentage is the new net interest margin?"" So it's the absolute NIM as a percentage, not the change.
+
+Original NIM was 5%, new NIM is ~3.17%. The calculation seems correct.
+
+Let me verify the division: 19 ÷ 600. Let's do it step by step. 600 goes into 19 zero times. Add a decimal point. 600 goes into 190 zero times. 600 goes into 1900 three times (3*600=1800), remainder 100. Bring down a zero: 1000. 600 goes into 1000 once (1*600=600), remainder 400. Bring down a zero: 4000. 600 goes into 4000 six times (6*600=3600), remainder 400. So it's 0.031666..., which is 3.1666...%. Rounded to two decimal places is 3.17%.
+
+Yes, that's correct. No mistakes here. The answer should be 3.17%.
+</think>
+
+**Sorunun Çözümü ve Kontrol:**
+
+**1. Varsayımlar ve Hesap Adımları:**
+- **Yıllık faiz geliri** = 85 milyon TL (sabit)
+- **Ortalama faiz getirili varlık** = 600 milyon TL (sabit)
+- **Faiz gideri** = 55 milyon TL → %20 artar (yeni faiz gideri = $ 55 \times 1.20 = 66 $ milyon TL)
+
+**2. Yeni Net Faiz Geliri Hesaplaması:**
+$$
+\text{Yeni Net Faiz Geliri} = \text{Faiz Geliri} - \text{Yeni Faiz Gideri} = 85 - 66 = 19 \, \text{milyon TL}
+$$
+
+**3. Yeni Net Faiz Marjı (NIM) Hesaplaması:**
+$$
+\text{Yeni NIM} = \frac{\text{Yeni Net Faiz Geliri}}{\text{Ortalama Faiz Getirili Varlık}} = \frac{19}{600} = 0.031666\ldots \approx 3.17\%
+$$
+
+**4. Kontrol ve Hata Analizi:**
+- **Faiz gideri artışı:** %20 artırmak, orijinal 55 milyon TL'yi 66 milyon TL'ye çıkarır (doğru).
+- **Net faiz geliri:** 85 - 66 = 19 milyon TL (doğru).
+- **NIM hesaplama:** $ \frac{19}{600} $, 3.17% olarak yuvarlanmış (iki ondalık basamak).
+
+**Sonuç:**  
+Faiz giderleri %20 artarsa, diğer değerler sabitken **yeni net faiz marjı %3.17** olur.
+
+**Cevap:** 3.17%"
+5,Zor,Faiz Oranı Riski,Single Agent,-6000000,TL,"Okay, let's tackle this problem step by step. So, the question is about a bank's interest rate sensitive assets and liabilities. The bank has 800 million TL in interest rate sensitive assets and 1 billion TL in interest rate sensitive liabilities. If interest rates increase by 300 basis points, we need to find the change in annual net interest income under the assumption of full and simultaneous repricing.
+
+First, I need to recall what a basis point is. A basis point is 0.01% of the interest rate. So, 300 basis points would be 3% (since 300 * 0.01% = 3%). Wait, no, actually, 1 basis point is 0.01%, so 300 basis points is 3.00%. Right.
+
+The problem mentions ""tam ve eş zamanlı yeniden fiyatlama"" which translates to ""full and simultaneous repricing."" So, that means that all the interest rate sensitive assets and liabilities reprice at the same time, and the change in interest rates is the same for both. So, the bank's net interest income (NII) would change based on the difference between the interest rate sensitive assets and liabilities.
+
+I remember that the formula for the change in net interest income due to interest rate changes is:
+
+ΔNII = (D_A * ΔR) * A - (D_L * ΔR) * L
+
+Wait, no, maybe it's better to think in terms of duration. But the problem says ""tam ve eş zamanlı yeniden fiyatlama"" which might imply that the duration is 1 year, so we can use the simple formula without duration. Wait, but in the problem statement, it's given as ""faize duyarlı varlıklar"" (interest rate sensitive assets) and ""faize duyarlı yükümlülükler"" (interest rate sensitive liabilities), so maybe they are considering the interest rate sensitive assets and liabilities as having a duration of 1 year, so the change in net interest income is (Interest rate sensitive assets - Interest rate sensitive liabilities) multiplied by the change in interest rate.
+
+Wait, but actually, the standard formula for the change in net interest income (ΔNII) when interest rates change by ΔR is:
+
+ΔNII = (Interest Rate Sensitive Assets - Interest Rate Sensitive Liabilities) * ΔR * (average duration)
+
+But the problem says ""tam ve eş zamanlı yeniden fiyatlama"" which translates to ""full and simultaneous repricing,"" so maybe they're assuming that the duration is 1, so the change in NII is (A - L) * ΔR * 1.
+
+Wait, but let me check. Let's think.
+
+In the context of interest rate risk, when you have interest rate sensitive assets and liabilities, the change in net interest income (NII) can be approximated by:
+
+ΔNII = (D_A * A - D_L * L) * ΔR
+
+But if it's ""full and simultaneous repricing,"" that might mean that the duration (D) is 1, so D_A and D_L are 1. Wait, but the problem states ""faize duyarlı varlıklar"" which are the interest rate sensitive assets. So maybe in this problem, they are considering the interest rate sensitive assets and liabilities as having a duration of 1 year, so the formula simplifies.
+
+Alternatively, maybe the problem is using the concept of ""interest rate sensitive"" as assets and liabilities that reprice immediately, so the change in NII is (A * ΔR) - (L * ΔR) because the interest rates on these assets and liabilities change by ΔR.
+
+Wait, but that would be the case if the assets and liabilities are all repricing at the same time. Let's see.
+
+Let me try to structure this.
+
+First, the bank has:
+
+- Interest rate sensitive assets (IRSA) = 800 million TL
+
+- Interest rate sensitive liabilities (IRSL) = 1,000 million TL
+
+Interest rates increase by 300 basis points, which is 3% (since 300 bp = 3%).
+
+We need to find the change in annual net interest income.
+
+Assuming full and simultaneous repricing, this means that the interest rate on IRSA and IRSL both increase by 3% at the same time.
+
+Net interest income (NII) is the interest income minus interest expenses.
+
+So, initially, the NII would be (IRSA * original rate) - (IRSL * original rate).
+
+But after the rate increase, it's (IRSA * (original rate + 3%)) - (IRSL * (original rate + 3%)).
+
+Therefore, the change in NII is [IRSA * (original rate + 3%)] - [IRSL * (original rate + 3%)] - [IRSA * original rate - IRSL * original rate]
+
+Simplifying, the change in NII would be (IRSA - IRSL) * 3%.
+
+Wait, that seems too simple, but maybe that's the case here.
+
+Wait, let's compute:
+
+ΔNII = (IRSA * ΔR) - (IRSL * ΔR) = (IRSA - IRSL) * ΔR
+
+Yes, because the change in interest income is IRSA * ΔR (since the rate increases by ΔR), and the change in interest expenses is IRSL * ΔR. So the net change is (IRSA - IRSL) * ΔR.
+
+But wait, that would be the case if the assets and liabilities are all repricing at the same time, which is what the problem states: ""tam ve eş zamanlı yeniden fiyatlama"" (full and simultaneous repricing).
+
+So, in this problem, the change in NII is (800 million - 1,000 million) * 3%.
+
+Wait, but 800 million is assets, 1,000 million is liabilities. So (800 - 1000) = -200 million.
+
+Then, ΔR is 3% (since 300 basis points = 3%).
+
+So, ΔNII = (-200 million TL) * 3% = -6 million TL.
+
+Wait, but the question says ""yıllık net faiz gelirindeki değişim kaç TL olur?"" which translates to ""what is the change in annual net interest income in TL?""
+
+So, the answer would be -6,000,000 TL. But since the question is probably expecting the magnitude, but in the problem statement, it's a change, so it's negative.
+
+But let's check the calculations again.
+
+First, 300 basis points = 3% (since 1 basis point = 0.01%, so 300 * 0.01% = 3%).
+
+Interest rate sensitive assets (IRSA) = 800 milyon TL
+
+Interest rate sensitive liabilities (IRSL) = 1,000 milyon TL
+
+Change in interest rate ΔR = 3% = 0.03 (in decimal)
+
+The change in NII is (IRSA - IRSL) * ΔR
+
+Wait, why? Because the interest income increases by IRSA * ΔR, and interest expenses increase by IRSL * ΔR. So the net change is (IRSA * ΔR) - (IRSL * ΔR) = (IRSA - IRSL) * ΔR.
+
+Yes, that's correct.
+
+So, (800 - 1000) * 3% = (-200) * 0.03 = -6,000,000 TL.
+
+So the change in annual net interest income is -6,000,000 TL.
+
+But the problem says ""faiz oranları 300 baz puan artarsa"" which means interest rates increase by 300 basis points, so the change in NII is negative, meaning the net interest income decreases by 6 million TL.
+
+But let's confirm if the formula is correct.
+
+Another way to think: If the bank has more liabilities than assets (in terms of interest rate sensitive), then when rates go up, the cost of liabilities increases more than the income from assets, leading to a decrease in NII.
+
+In this case, IRSL (1,000 million) is greater than IRSA (800 million), so the bank's interest expense will increase more than interest income, hence NII decreases.
+
+So the calculation seems correct.
+
+Wait, but in some contexts, the net interest income change is calculated as (D_A - D_L) * A * ΔR, but here the problem states ""tam ve eş zamanlı yeniden fiyatlama"" which might mean that the duration is 1, so D_A and D_L are 1. But in this problem, since it's ""faize duyarlı varlıklar"" and ""faize duyarlı yükümlülükler"", they might be considering the interest rate sensitive assets and liabilities as having a duration of 1 year, so the formula simplifies to (A - L) * ΔR.
+
+Alternatively, if they were using duration, but the problem says ""tam ve eş zamanlı yeniden fiyatlama"" which might mean that the repricing happens immediately without any duration, so the change is (A - L) * ΔR.
+
+Yes, I think the answer is -6,000,000 TL.
+
+Let me check units:
+
+800 milyon TL = 800,000,000 TL
+
+1 milyar TL = 1,000,000,000 TL
+
+ΔR = 300 basis points = 3% = 0.03
+
+So (800,000,000 - 1,000,000,000) * 0.03 = (-200,000,000) * 0.03 = -6,000,000 TL.
+
+Yes, that's correct.
+
+So the change in annual net interest income is -6,000,000 TL.
+
+But the problem says ""yıllık net faiz gelirindeki değişim kaç TL olur?"" which is ""what is the change in annual net interest income in TL?"" So the answer is -6,000,000 TL.
+
+But in some contexts, the question might expect the absolute value, but since it's a change, it's negative.
+
+But let's see if there's a different approach.
+
+Wait, another thought: In some cases, the net interest income change is calculated as (A * ΔR) - (L * ΔR), but if the assets and liabilities have different durations, but here the problem states ""tam ve eş zamanlı yeniden fiyatlama"" which implies that they reprice immediately, so the duration is 1. So the formula is correct.
+
+Yes, I think this is right.
+</think>
+
+**Sorunun Çözümü:**
+
+**Varsayımlar:**
+1. Faize duyarlı varlıklar (IRSA) = 800 milyon TL
+2. Faize duyarlı yükümlülükler (IRSL) = 1 milyar TL
+3. Faiz oranlarının artış miktarı = 300 baz puan = **3%** (1 baz puan = 0.01%)
+4. ""Tam ve eş zamanlı yeniden fiyatlama"" varsayımı altında, varlıklar ve yükümlülükler aynı anda faiz oranlarında değişir.
+
+**Hesap Adımları:**
+1. **Net Faiz Gelir Değişimi Formülü:**  
+   $$ \Delta \text{NII} = (\text{IRSA} - \text{IRSL}) \times \Delta R $$  
+   (Burada $\Delta R$ faiz oranının değişimi)
+
+2. **Değişkenlerin Değerleri:**  
+   - $\text{IRSA} - \text{IRSL} = 800 \, \text{milyon TL} - 1000 \, \text{milyon TL} = -200 \, \text{milyon TL}$  
+   - $\Delta R = 3\% = 0.03$
+
+3. **Hesaplama:**  
+   $$
+   \Delta \text{NII} = (-200 \, \text{milyon TL}) \times 0.03 = -6 \, \text{milyon TL}
+   $$
+
+**Sonuç:**  
+Faiz oranları 300 baz puan artarsa, yıllık net faiz gelirindeki değişim **-6 milyon TL** olur. Negatif değer, faiz oranlarının artmasıyla net faiz gelirinin azalacağını gösterir.
+
+**Cevap:**  
+$$
+\boxed{-6000000}
+$$",65.84,152,2815,,
+5,Zor,Faiz Oranı Riski,Multi Agent,-6000000,TL,"Okay, let me try to figure out this problem step by step. The user is asking about the change in annual net interest income (NII) when interest rates increase by 300 basis points (3%), under the assumption of full and simultaneous repricing. 
+
+First, I need to recall what ""full and simultaneous repricing"" means. From what I remember in banking, this refers to a scenario where all interest-sensitive assets and liabilities reprice immediately at the new interest rate. There's no time lag or partial repricing involved. So, the change in NII is calculated directly using the difference between the assets and liabilities multiplied by the change in interest rates.
+
+The problem states that the bank has 800 million TL in interest-sensitive assets (ISA) and 1 billion TL in interest-sensitive liabilities (ISL). The interest rate increase is 300 basis points, which is equivalent to 3% (since 1 basis point = 0.01%, so 300 basis points = 3%).
+
+The formula for the change in net interest income under full and simultaneous repricing is:  
+ΔNII = (ISA - ISL) × Δr
+
+Let me plug in the numbers.  
+ISA = 800,000,000 TL  
+ISL = 1,000,000,000 TL  
+Δr = 0.03 (3%)
+
+So, (ISA - ISL) = 800,000,000 - 1,000,000,000 = -200,000,000 TL
+
+Then, ΔNII = (-200,000,000) × 0.03 = -6,000,000 TL
+
+Wait, the negative sign here indicates a decrease in net interest income. That makes sense because the liabilities are larger than the assets, so when interest rates rise, the cost of liabilities increases more than the income from assets, leading to a net decrease.
+
+Let me double-check if the formula is correct. In standard interest rate risk analysis, when all assets and liabilities reprice simultaneously, the change in NII is indeed (ISA - ISL) × Δr. This is different from the duration-based approach where you consider the duration of assets and liabilities. But since the problem specifies ""full and simultaneous repricing,"" we don't need to account for duration effects. The calculation here is straightforward.
+
+Another way to think about it: If interest rates go up by 3%, the interest income from assets would increase by 800m * 0.03 = 24 million TL, and the interest expense on liabilities would increase by 1000m * 0.03 = 30 million TL. The difference (24m - 30m) = -6 million TL. Yep, that matches the calculation.
+
+So the answer should be -6,000,000 TL. The problem asks for the change in annual net interest income, and the negative sign shows that it's a decrease of 6 million TL.
+
+I think that's solid. Let me just make sure there's no trick here. The problem says ""yıllık net faiz gelirindeki değişim"" which is the change in annual net interest income. The units are in TL, and they specified 1 milyar is 1,000,000,000 TL, so the numbers check out.
+
+Yep, the answer is definitely -6,000,000 TL.
+</think>
+
+**Sorunun Çözümü:**
+
+**Veriler:**
+- Faize duyarlı varlıklar (ISA) = 800 milyon TL  
+- Faize duyarlı yükümlülükler (ISL) = 1 milyar TL  
+- Faiz oranı artışı = 300 baz puan (3%)  
+- Tam ve eş zamanlı yeniden fiyatlama varsayımı  
+
+**Hesaplama Adımları:**  
+1. **Faiz oranındaki değişim (Δr):**  
+   300 baz puan = 3% = 0.03  
+
+2. **Net Faiz Geliri Değişimi Formülü:**  
+   $$
+   \Delta \text{Net Faiz Geliri} = (\text{ISA} - \text{ISL}) \times \Delta r
+   $$
+
+3. **Hesaplama:**  
+   $$
+   \Delta \text{Net Faiz Geliri} = (800\,000\,000 - 1\,000\,000\,000) \times 0.03 = (-200\,000\,000) \times 0.03 = -6\,000\,000\ \text{TL}
+   $$
+
+**Sonuç:**  
+Faiz oranları 300 baz puan artarsa, bankanın yıllık net faiz geliri **-6 milyon TL** (yani **6 milyon TL azalır**). 
+
+**Nedeni:** Faize duyarlı yükümlülükler (1 milyar TL) varlıklar (800 milyon TL)ten fazla olduğu için, faiz oranındaki artış sonucunda maliyet artışı net faiz gelirini azaltır. Tam ve eş zamanlı yeniden fiyatlama varsayımı altında, hesaplama sadece varlık ve yükümlülük miktarlarının faiz oranındaki değişimle çarpımıyla yapılır. 
+
+**Not:** Negatif değer, net faiz gelirindeki azalma anlamına gelir. 
+
+**Cevap:** **-6,000,000 TL**",135.41,5121,5409,"Okay, let's try to figure out this problem step by step. So, the question is about a bank's interest rate sensitive assets and liabilities. The bank has 800 million TL in interest-sensitive assets and 1 billion TL in interest-sensitive liabilities. If interest rates increase by 300 basis points, we need to find the change in the bank's annual net interest income under the assumption of full and immediate repricing.
+
+First, I need to recall what a basis point is. I think 1 basis point is 0.01%, so 300 basis points would be 3% (since 300 * 0.01% = 3%). Wait, no, actually, 1 basis point is 0.01%, so 300 basis points is 3.00%. Yeah, that's right.
+
+Now, the key here is the duration or the interest rate sensitivity. But the problem says ""tam ve eş zamanlı yeniden fiyatlama"" which translates to ""full and simultaneous repricing"" assumption. So, this is probably a simple interest rate sensitivity where the change in net interest income is calculated based on the difference between assets and liabilities, multiplied by the change in interest rates.
+
+Wait, in the context of interest rate risk, the formula for the change in net interest income (NII) when interest rates change is:
+
+ΔNII = (Duration of Assets - Duration of Liabilities) * Change in Interest Rate * Assets or Liabilities?
+
+Wait, no, maybe since it's a full and immediate repricing, we don't need duration. Because if it's full repricing, the bank's assets and liabilities will reprice immediately, so the change in NII is (Interest-sensitive assets - Interest-sensitive liabilities) * change in interest rate.
+
+Wait, but the problem states ""faize duyarlı varlıklar"" (interest-sensitive assets) and ""faize duyarlı yükümlülükler"" (interest-sensitive liabilities). So, the bank's assets and liabilities that are sensitive to interest rates.
+
+The problem says that if interest rates increase by 300 basis points (3%), then the change in annual net interest income.
+
+But in a bank, net interest income is the interest income from assets minus interest expenses on liabilities.
+
+So, the change in NII would be the change in interest income (from assets) minus the change in interest expenses (from liabilities).
+
+Since the interest rates increase by 3%, the interest income from assets would increase by 3% of the assets, and interest expenses on liabilities would increase by 3% of the liabilities.
+
+Wait, but the problem says ""tam ve eş zamanlı yeniden fiyatlama"" which is ""full and simultaneous repricing"". So, this means that all the interest-sensitive assets and liabilities reprice immediately. So, the change in NII is (interest rate change) * (assets - liabilities).
+
+Wait, no. Let me think again.
+
+Suppose the initial interest rate is r. Then, interest income from assets is 800 million TL * r. Interest expenses on liabilities is 1 billion TL * r.
+
+But when interest rates increase by 300 basis points (3%), the new interest rate is r + 0.03.
+
+So, new interest income = 800 million * (r + 0.03)
+
+New interest expenses = 1 billion * (r + 0.03)
+
+Therefore, the change in NII is [800*(r + 0.03) - 1000*(r + 0.03)] - [800*r - 1000*r] = (800 - 1000)*(0.03) = (-200 million TL * 0.03) = -6 million TL.
+
+Wait, but the problem says ""yıllık net faiz gelirindeki değişim"" which is the change in annual net interest income.
+
+So, the change in NII is (Interest rate change) * (Assets - Liabilities) ?
+
+Wait, no. Wait, the standard formula for the change in net interest income when interest rates change is:
+
+ΔNII = (ΔRate) * (Weighted Average Assets - Weighted Average Liabilities)
+
+But in this case, since it's a full repricing, maybe it's simpler.
+
+Wait, the problem states ""faize duyarlı varlıklar"" (interest-sensitive assets) and ""faize duyarlı yükümlülükler"" (interest-sensitive liabilities). So, the bank has 800 million TL in assets that reprice with interest rates, and 1 billion TL in liabilities that reprice.
+
+So, the change in NII would be (Interest rate change) * (Assets - Liabilities) ?
+
+Wait, but the problem is that when interest rates increase, the bank's interest income from assets would increase, but interest expenses on liabilities would also increase. Since the liabilities are higher than assets, the net effect would be a decrease in NII.
+
+Let me compute it.
+
+Let’s denote:
+
+Interest-sensitive assets (ISA) = 800 million TL
+
+Interest-sensitive liabilities (ISL) = 1000 million TL
+
+Interest rate change (Δr) = 300 basis points = 3% (0.03)
+
+The change in NII is (ISA * Δr) - (ISL * Δr) = Δr * (ISA - ISL)
+
+Wait, no. Wait, NII is interest income minus interest expenses.
+
+Initially, NII = (ISA * r) - (ISL * r)
+
+After rate change, NII_new = (ISA * (r + Δr)) - (ISL * (r + Δr))
+
+So, ΔNII = NII_new - NII_initial = [ISA*(r + Δr) - ISL*(r + Δr)] - [ISA*r - ISL*r] = (ISA - ISL)*Δr
+
+Yes, exactly. So, the change in NII is (ISA - ISL) * Δr.
+
+But in this case, ISA is 800 million, ISL is 1000 million, so (800 - 1000) = -200 million TL.
+
+Δr is 3% (0.03).
+
+So, ΔNII = (-200 million) * 0.03 = -6 million TL.
+
+But the question says ""yıllık net faiz gelirindeki değişim kaç TL olur?"" which translates to ""how many TL will the annual net interest income change?""
+
+So, the answer is -6 million TL. But since the problem might expect the absolute value, but probably it's negative, indicating a decrease.
+
+Wait, but let me check the units again.
+
+The problem states:
+
+Bir bankanın faize duyarlı varlıkları 800 milyon TL, faize duyarlı yükümlülükleri 1 milyar TL'dir.
+
+So, 800 million TL assets, 1 billion TL liabilities.
+
+300 basis points increase in interest rates.
+
+So, the change in NII is (800M - 1000M) * 3% = (-200M) * 0.03 = -6 million TL.
+
+Yes, that seems right.
+
+But wait, in some contexts, the ""net interest income"" is calculated as interest income minus interest expenses, so if interest rates go up, the bank's interest expenses (on liabilities) will increase more than interest income (since liabilities are larger), so the net effect is a decrease in NII.
+
+So, the change is -6 million TL.
+
+But the problem says ""tam ve eş zamanlı yeniden fiyatlama"" which is ""full and simultaneous repricing"". So, this assumes that all interest-sensitive assets and liabilities reprice at the new rate immediately, so there's no duration effect, just a simple multiplication.
+
+Therefore, the answer should be -6 million TL.
+
+Wait, but in the problem statement, the interest rate increase is 300 basis points. 300 basis points is 3%, right? Because 1 basis point = 0.01%, so 300 basis points = 3%.
+
+Yes.
+
+So, the calculation is (800 - 1000) million TL * 3% = (-200) * 0.03 = -6 million TL.
+
+So, the annual net interest income decreases by 6 million TL.
+
+The problem asks for ""yıllık net faiz gelirindeki değişim kaç TL olur?"" which is ""how many TL will the annual net interest income change?""
+
+So, the answer is -6,000,000 TL. But in the problem statement, they might want the magnitude, but the question says ""değişim"" which is change, so it's negative.
+
+But let me check once more.
+
+Alternative approach: In some cases, the formula for the change in net interest income is ΔNII = (Δr) * (Weighted Average Assets - Weighted Average Liabilities). But in this case, since it's full repricing, the weighted average is just the total amounts given.
+
+Yes, so the calculation is correct.
+
+So, the answer is -6 million TL.
+
+But in the problem, the numbers are in TL (Turkish Lira), so the answer should be written as -6.000.000 TL or -6.000.000 TL.
+
+Wait, the problem says ""kaç TL olur?"" so the answer is -6 milyon TL.
+
+But in the problem statement, the user might expect the answer in the same units as the inputs. The inputs are 800 milyon TL and 1 milyar TL.
+
+So, 800 milyon is 800,000,000 TL, 1 milyar is 1,000,000,000 TL.
+
+The change is (800,000,000 - 1,000,000,000) * 0.03 = (-200,000,000) * 0.03 = -6,000,000 TL.
+
+Yes, so the answer is -6,000,000 TL.
+
+But in the problem, it's ""yıllık net faiz gelirindeki değişim"", so the change in annual net interest income is -6,000,000 TL.
+
+But the problem says ""tam ve eş zamanlı yeniden fiyatlama"" which is full and simultaneous repricing. So, this is the case where the change is exactly (ISA - ISL) * Δr.
+
+Yes, so the answer is -6 million TL.
+
+I think that's it.
+</think>
+
+**Sorunun Çözümü:**
+
+**Varsayımlar:**
+- Faize duyarlı varlıklar (ISA) = 800 milyon TL
+- Faize duyarlı yükümlülükler (ISL) = 1 milyar TL
+- Faiz oranı artışı = 300 baz puan (3%)
+- Tam ve eş zamanlı yeniden fiyatlama varsayımı (tüm varlıklar ve yükümlülükler anında yeni faiz oranına göre yeniden fiyatlama)
+
+**Hesap Adımları:**
+1. **Faiz oranındaki değişim (Δr):**  
+   300 baz puan = 3% (0.03)
+
+2. **Net Faiz Geliri Değişimi Formülü:**  
+   ΔNet Faiz Geliri = (ISA - ISL) × Δr
+
+3. **Hesaplama:**  
+   ΔNet Faiz Geliri = (800 milyon TL - 1000 milyon TL) × 0.03  
+   = (-200 milyon TL) × 0.03  
+   = **-6 milyon TL**
+
+**Sonuç:**  
+Faiz oranları 300 baz puan artarsa, bankanın yıllık net faiz geliri **-6 milyon TL** (yani 6 milyon TL azalır). 
+
+**Nedeni:** Faize duyarlı yükümlülükler (1 milyar TL) varlıklar (800 milyon TL)ten fazla olduğu için faiz oranındaki artış sonucunda net faiz geliri azalır. Tam ve eş zamanlı yeniden fiyatlama varsayımı altında, hesaplama sadece varlık ve yükümlülük miktarlarının faiz oranındaki değişimle çarpımıyla yapılır.","Okay, let me go through this step by step to make sure I understand everything correctly.
+
+First, the problem states that a bank has 800 million TL in interest-sensitive assets (ISA) and 1 billion TL in interest-sensitive liabilities (ISL). The question is asking for the change in the bank's annual net interest income (NII) if interest rates increase by 300 basis points (3%), under the assumption of full and simultaneous repricing.
+
+Hmm, so I need to recall what ""full and simultaneous repricing"" means here. From what I know, in interest rate risk analysis, this assumption means that all interest-sensitive assets and liabilities reprice immediately at the new interest rate. There's no duration effect or time lags involved. So, the change in NII is calculated directly based on the difference between the assets and liabilities multiplied by the change in interest rates.
+
+Let me confirm the formula. Net interest income (NII) is typically calculated as interest income minus interest expenses. So, if interest rates go up by Δr, the new interest income would be ISA × (r + Δr), and the new interest expenses would be ISL × (r + Δr). The change in NII would then be:
+
+ΔNII = [ISA × (r + Δr) - ISL × (r + Δr)] - [ISA × r - ISL × r]  
+= (ISA - ISL) × Δr
+
+Yes, that simplifies to (ISA - ISL) multiplied by the change in interest rate. So the formula is correct.
+
+Now, plugging in the numbers:
+
+ISA = 800 million TL  
+ISL = 1000 million TL  
+Δr = 300 basis points = 3% = 0.03
+
+So, (ISA - ISL) = 800 - 1000 = -200 million TL
+
+Then, ΔNII = (-200 million TL) × 0.03 = -6 million TL
+
+Wait, the problem says ""yıllık net faiz gelirindeki değişim kaç TL olur?"" which translates to ""how many TL will the annual net interest income change?"" So the answer is a decrease of 6 million TL.
+
+Let me check if I made any mistakes here.
+
+First, the basis point conversion: 300 basis points is indeed 3%. Because 1 basis point = 0.01%, so 300 × 0.01% = 3%.
+
+The full and simultaneous repricing assumption: This means that all interest-sensitive assets and liabilities reprice immediately. So there's no duration effect, and the calculation is straightforward as (ISA - ISL) × Δr. This is different from the standard duration-based approach where you have durations multiplied by the interest rate change. But since the problem specifies ""tam ve eş zamanlı yeniden fiyatlama"" (full and simultaneous repricing), we don't need to consider duration. The problem states that the assets and liabilities are already interest-sensitive, so we can directly use the given amounts.
+
+Another check: The problem states ""faize duyarlı varlıklar"" and ""faize duyarlı yükümlülükler"" which are interest-sensitive assets and liabilities. So, the 800 million TL and 1 billion TL are the amounts that are sensitive to interest rates. Therefore, the calculation is correct.
+
+Wait, but in some contexts, the net interest income change might be calculated as (weighted average assets - weighted average liabilities) × Δr. But here, since it's full repricing, the ""weighted average"" is just the total amounts because all the interest-sensitive assets and liabilities reprice at the same time. So the formula holds.
+
+So, the answer should be -6 million TL. The negative sign indicates a decrease in net interest income.
+
+Let me see if the problem expects the answer in any specific format. The inputs are in TL (Turkish Lira), so the answer should be in TL. The problem says ""kaç TL olur?"" so the answer is -6,000,000 TL.
+
+Wait, but the problem says ""tam ve eş zamanlı yeniden fiyatlama"" which might be translated as ""full and simultaneous repricing"". In some textbooks, this is the assumption where all interest-sensitive assets and liabilities reprice immediately, so the change in NII is indeed (ISA - ISL) × Δr. So the calculation is correct.
+
+I think that's solid. The answer is -6 million TL.
+</think>
+
+**Sorunun Çözümü:**
+
+**Varsayımlar:**
+- Faize duyarlı varlıklar (ISA) = 800 milyon TL
+- Faize duyarlı yükümlülükler (ISL) = 1 milyar TL
+- Faiz oranı artışı = 300 baz puan (3%)
+- Tam ve eş zamanlı yeniden fiyatlama varsayımı (tüm varlıklar ve yükümlülükler anında yeni faiz oranına göre yeniden fiyatlama)
+
+**Hesap Adımları:**
+1. **Faiz oranındaki değişim (Δr):**  
+   300 baz puan = 3% (0.03)
+
+2. **Net Faiz Geliri Değişimi Formülü:**  
+   ΔNet Faiz Geliri = (ISA - ISL) × Δr
+
+3. **Hesaplama:**  
+   ΔNet Faiz Geliri = (800 milyon TL - 1000 milyon TL) × 0.03  
+   = (-200 milyon TL) × 0.03  
+   = **-6 milyon TL**
+
+**Sonuç:**  
+Faiz oranları 300 baz puan artarsa, bankanın yıllık net faiz geliri **-6 milyon TL** (yani 6 milyon TL azalır). 
+
+**Nedeni:** Faize duyarlı yükümlülükler (1 milyar TL) varlıklar (800 milyon TL)ten fazla olduğu için faiz oranındaki artış sonucunda net faiz geliri azalır. Tam ve eş zamanlı yeniden fiyatlama varsayımı altında, hesaplama sadece varlık ve yükümlülük miktarlarının faiz oranındaki değişimle çarpımıyla yapılır."

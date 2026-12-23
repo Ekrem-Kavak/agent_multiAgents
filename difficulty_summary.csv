@@ -1,0 +1,9 @@
+difficulty,system,accuracy,avg_duration,avg_tokens
+Kolay,Multi Agent,100.0,58.65,5136.0
+Kolay,Single Agent,100.0,19.64,851.0
+Orta,Multi Agent,100.0,69.33,6284.0
+Orta,Single Agent,100.0,23.045,1149.5
+Zor,Multi Agent,80.0,151.534,10822.0
+Zor,Single Agent,80.0,91.35,3694.2
+Çok Zor,Multi Agent,85.71428571428571,196.01714285714283,12389.0
+Çok Zor,Single Agent,85.71428571428571,125.95428571428572,4904.428571428572
